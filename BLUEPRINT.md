@@ -1,0 +1,2 @@
+# UI Lab blueprint
+Separate prototype from production Flutter app. Planned screens: Wallet, Home, Dashboard, Q Lens, Answers, Review Vault, Review Quiz, Top Thinkers, Profile, Settings, Onboarding. Shared components and assets as needed. No real payments, credentials, user data or backend calls.

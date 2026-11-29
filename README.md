@@ -1,2 +1,1 @@
-# quaptureiq-prototypes
-QuaptureIQ interactive UI prototypes
+# quaptureiq-ui-lab

@@ -1,0 +1,2 @@
+# Design system
+Neutral warm white #F8F7F4; navy #101C30; teal #176B80. Memberships: Student #842E40, Professional #174D3B, University #785C2C. Use official logo. Toasts: bottom, dismissible, 4.5 seconds. Avoid unnecessary gradients.

@@ -1,0 +1,2 @@
+# Implementation guide
+After explicit approval, map prototype components to Flutter widgets. Verify actual entitlement limits, billing and reset rules against production configuration. Test accessibility, responsive layouts, payment flows and regression suite. Never use illustrative prototype balances as production configuration.
